@@ -1,0 +1,1 @@
+-- Arquivo responsável por documentar o banco de dados, colocar aqui os CREATES, SELECT, UPDATEDE.
